@@ -1,24 +1,41 @@
 # Week 1: SQL Basics — Exploring UrbanStyle's data
 
+**Role:** C — Product Data Explorer  
+**Database:** UrbanStyle (Supabase)  
+**Table explored:** `public.products`
+
 ## What I did
 
-- Investigated the `products` table in the UrbanStyle Supabase database using SQL queries.
-- Identified 362 products across five categories.
-- Found that retail prices range from €13.53 to €434.08.
-- Checked for missing retail prices and categories; neither field contained missing values.
-- Used `GROUP BY` to investigate the distribution of products across categories.
-- Took part in building the team's shared Data Landscape.
+- Inspected the `products` table and its fields.
+- Counted **362 products** across **five categories**.
+- Explored the distribution of products by category using `GROUP BY`.
+- Investigated retail-price extremes: **€13.53** to **€434.08**.
+- Checked for missing values in the category and retail-price fields; neither contained missing values.
+- Contributed to the team's shared Data Landscape.
+
+## Product distribution
+
+| Category | Products |
+|---|---:|
+| meeste_riided | 82 |
+| jalanõusid | 73 |
+| laste_riided | 70 |
+| naiste_riided | 70 |
+| aksessuaarid | 67 |
+| **Total** | **362** |
 
 ## Key takeaways
 
-- Developed practical experience using `COUNT`, `DISTINCT`, `ORDER BY`, `LIMIT` and `GROUP BY`.
-- Learned how SQL can be used to investigate database structure, data quality and product distribution, and translate query results into business observations.
+- Practised using `COUNT`, `COUNT(DISTINCT ...)`, `MIN`, `MAX`, `GROUP BY`, `ORDER BY` and `LIMIT`.
+- Used SQL to examine the scope of a dataset, compare category sizes, inspect price ranges and check selected fields for missing values.
+- Connected query results to basic business observations about product assortment and pricing.
 
 ## Files
 
-- `individual/week1_products_exploration.sql` — my SQL queries.
-- `individual/week1_results_screenshot.png` — screenshot of query results.
+- [`week1_products_exploration.sql`](individual/week1_products_exploration.sql) — five commented SQL queries used for the exploration.
+- `individual/week1_results_screenshot.png` — execution evidence; **not yet uploaded**.
 
-## Team's work
+## Team contribution
 
-- [https://docs.google.com/document/d/15AzwNYoRQ77qJn8EY4rr5gtFzzx0ii_aT8Yk_xdjEcA/edit?tab=t.0#heading=h.psfm]
+- [Team Data Landscape](https://docs.google.com/document/d/15AzwNYoRQ77qJn8EY4rr5gtFzzx0ii_aT8Yk_xdjEcA/edit?tab=t.0#heading=h.psfm)
+
