@@ -10,8 +10,9 @@
 - Identified **362 products** across **five categories**.
 - Explored product distribution across categories using `GROUP BY`.
 - Identified a retail-price range of **€13.53–€434.08**.
-- Checked for missing values in the category and retail-price fields; neither contained missing values.
+- Checked for missing (NULL) values in product names, categories and retail prices; none were found.
 - Contributed to the team's shared Data Landscape.
+- The UrbanStyle products table contains 362 products across five categories, with category counts ranging from 67 to 82. Retail prices range from €13.53 to €434.08. Footwear dominates the ten highest-priced products, while accessories dominate the ten lowest-priced products. No NULL values were found in the product_name, category or retail_price fields.
 
 ## Key takeaways
 
