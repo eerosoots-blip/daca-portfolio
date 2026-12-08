@@ -21,9 +21,17 @@
 
 ## Files
 
-- [`week1_products_exploration.sql`](individual/week1_products_exploration.sql) — commented SQL queries for the exploration.
-- `individual/week1_results_screenshot.png` — execution evidence; **not yet uploaded**.
+### SQL script
 
+- [`week1_products_exploration.sql`](individual/week1_products_exploration.sql) — five commented SQL queries used for the product data exploration.
+
+### Query execution evidence
+
+- [Query 1 — Overall inventory profile](individual/DACA_UrbanStyle_week_1_query_1.png)
+- [Query 2 — Product distribution by category](individual/DACA_UrbanStyle_week_1_query_2.png)
+- [Query 3 — Ten highest-priced products](individual/DACA_UrbanStyle_week_1_query_3.png)
+- [Query 4 — Ten lowest-priced products](individual/DACA_UrbanStyle_week_1_query_4.png)
+- [Query 5 — Missing-value checks](individual/DACA_UrbanStyle_week_1_query_5.png)
 ## Team contribution
 
 - [Team Data Landscape](https://docs.google.com/document/d/15AzwNYoRQ77qJn8EY4rr5gtFzzx0ii_aT8Yk_xdjEcA/edit?tab=t.0#heading=h.psfm)
