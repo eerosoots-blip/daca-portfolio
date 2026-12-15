@@ -61,3 +61,13 @@ A further query identified transactions where the recorded sales price differed 
 This individual task formed part of the Week 2 UrbanStyle marketing data cleaning group project.
 
 The results contributed to the wider team effort to assess and improve the quality and consistency of the UrbanStyle database.
+
+### Team contribution
+
+This individual task formed part of the Week 2 UrbanStyle marketing data cleaning group project.
+
+The results contributed to the wider team effort to assess and improve the quality and consistency of the UrbanStyle database.
+
+The collaborative findings, validation results and business recommendations are documented in the [Week 2 Team Summary Report (PDF)](https://github.com/martin-chizhov/urbanstyle-marketing-data/blob/main/portfolio/week-2/Team%20summary%20report.pdf).
+
+The individual SQL script and supporting analysis are maintained in this personal portfolio.
